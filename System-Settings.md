@@ -29,8 +29,8 @@ settings.push({
     key: 'playOnDamage',
     folder: game.system.title || game.system.name,
     options: { // Options for the setting
-        name: 'autoanimations.settings.crithit_name',
-        hint: 'autoanimations.settings.crithit_hint',
+        name: 'autoanimationsAdapter.settings.crithit_name',
+        hint: 'autoanimationsAdapter.settings.crithit_hint',
         scope: scope.world,
         type: Boolean,
         default: false,
