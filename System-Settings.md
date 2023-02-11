@@ -29,10 +29,10 @@ settings.push({
     key: 'playOnDamage',
     folder: game.system.title || game.system.name,
     options: { // Options for the setting
-        name: 'autoanimations.settings.crithit_name', // Setting Name
-        hint: 'autoanimations.settings.crithit_hint', // Setting Hint
-        scope: scope.world,   // SCOPE: scope.world or scope.client
-        type: Boolean,  // Type: Boolean, String 
+        name: 'autoanimations.settings.crithit_name',
+        hint: 'autoanimations.settings.crithit_hint',
+        scope: scope.world,
+        type: Boolean,
         default: false,
         config: true
     }
